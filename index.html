@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Life of Man Fashion | Men's Wear, Wadgaon Road, Yavatmal</title>
+<meta name="description" content="Life of Man Fashion, Wadgaon Road, Yavatmal. T-shirts, polo, shirts, lowers aur winter collection.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0e0e0e;--card:#181818;--line:#2a2a2a;--txt:#f3f1ec;--mute:#a9a59b;--gold:#e0b25a;--wa:#25d366}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--txt);font-family:Poppins,system-ui,sans-serif;line-height:1.55;padding-bottom:84px}
+a{color:inherit;text-decoration:none}
+.hero{position:relative;min-height:92vh;display:flex;align-items:flex-end;background:#000 url(images/hero.jpg) center/cover no-repeat}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.35) 0%,rgba(0,0,0,.2) 35%,rgba(14,14,14,.96) 100%)}
+.hero-in{position:relative;z-index:1;padding:24px 20px 40px;max-width:900px;margin:0 auto;width:100%}
+.loc{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
+h1{font-family:Oswald,Impact,sans-serif;font-weight:600;font-size:clamp(46px,13vw,104px);line-height:1;letter-spacing:.03em;margin:8px 0 6px}
+.tag{color:#ddd8cc;max-width:460px}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 22px;border-radius:999px;font-weight:600;font-size:15px;border:1.5px solid var(--txt);transition:.2s}
+.btn.wa{background:var(--wa);border-color:var(--wa);color:#05260f}
+.btn:hover{transform:translateY(-2px)}
+section{max-width:1100px;margin:0 auto;padding:54px 18px 8px}
+h2{font-family:Oswald,Impact,sans-serif;font-weight:500;font-size:clamp(28px,6vw,42px);letter-spacing:.04em;text-transform:uppercase}
+.sub{color:var(--mute);margin:6px 0 20px;max-width:560px}
+.chips{display:flex;gap:8px;overflow-x:auto;padding-bottom:8px;margin-bottom:14px;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;padding:8px 16px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--txt);font:500 14px Poppins,sans-serif;cursor:pointer}
+.chip.on{background:var(--gold);border-color:var(--gold);color:#1a1405}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+@media(min-width:760px){.grid{grid-template-columns:repeat(4,1fr);gap:16px}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;transition:.25s}
+.card:hover{transform:translateY(-4px);border-color:var(--gold)}
+.card.hide{display:none}
+.card img{width:100%;aspect-ratio:3/4;object-fit:cover;display:block;background:#222}
+.info{padding:10px 12px 12px}
+.name{font-weight:500;font-size:14px}
+.price{font-size:13px;color:var(--gold);margin-top:2px}
+.ask{font-size:12px;color:var(--wa);margin-top:6px}
+.store{display:grid;gap:18px}
+@media(min-width:760px){.store{grid-template-columns:1fr 1fr;align-items:center}}
+.store img{width:100%;border-radius:14px;border:1px solid var(--line);display:block;max-height:560px;object-fit:cover}
+.box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
+.box p{color:#ddd8cc;margin-bottom:6px}
+.box .btns{margin-top:16px}
+footer{text-align:center;color:var(--mute);font-size:13px;padding:44px 18px 20px}
+.fab{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:9;display:flex;gap:10px}
+.fab a{width:54px;height:54px;border-radius:50%;display:grid;place-items:center;font-size:24px;box-shadow:0 6px 18px rgba(0,0,0,.5)}
+.fab .w{background:var(--wa)}.fab .c{background:var(--gold);color:#000}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="hero-in">
+    <div class="loc">Wadgaon Road · Yavatmal</div>
+    <h1>LIFE OF MAN</h1>
+    <p class="tag">Men's Fashion Store. T-shirts, polo, shirts, lowers aur winter jackets, sab ek hi jagah.</p>
+    <div class="btns">
+      <a class="btn wa" id="heroWa" href="#">💬 WhatsApp pe chat karo</a>
+      <a class="btn" href="tel:+919595630507">📞 Call karo</a>
+    </div>
+  </div>
+</header>
+
+<section id="collection">
+  <h2>Naya Collection</h2>
+  <p class="sub">Kapde pe tap karo, seedha hamare WhatsApp pe chat khulegi. Price aur availability wahin pucho.</p>
+  <div class="chips" id="chips">
+    <button class="chip on" data-f="all">Sab</button>
+    <button class="chip" data-f="tee">T-Shirts</button>
+    <button class="chip" data-f="polo">Polo</button>
+    <button class="chip" data-f="shirt">Shirts</button>
+    <button class="chip" data-f="lower">Lowers</button>
+    <button class="chip" data-f="jacket">Jackets</button>
+  </div>
+  <div class="grid" id="grid"></div>
+</section>
+
+<section>
+  <h2>Store ke andar</h2>
+  <p class="sub">Casuals, shirts, hoodies, winter wear aur bahut kuch. Aao, aaram se pasand karo.</p>
+  <div class="store">
+    <img src="images/store-inside.jpg" alt="Life of Man Fashion store, Yavatmal" loading="lazy">
+    <div class="box">
+      <h2 style="font-size:26px">Store pe aao</h2>
+      <p style="margin-top:10px">📍 Above Arun Ice Cream, near SBI Branch,<br>beside MRF Tyres, in front of DCB Bank,<br>Wadgaon Road, Yavatmal</p>
+      <p>📞 95956 30507</p>
+      <div class="btns">
+        <a class="btn" href="https://www.google.com/maps/search/?api=1&query=Life+of+Man+Fashion+Wadgaon+Road+Yavatmal" target="_blank" rel="noopener">🧭 Directions</a>
+        <a class="btn" href="tel:+919595630507">📞 Call</a>
+        <a class="btn" href="https://www.instagram.com/lom_yavatmal" target="_blank" rel="noopener">📸 Instagram</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  Life of Man Fashion · Wadgaon Road, Yavatmal<br>95956 30507 · @lom_yavatmal
+</footer>
+
+<div class="fab">
+  <a class="c" href="tel:+919595630507" aria-label="Call">📞</a>
+  <a class="w" id="fabWa" href="#" aria-label="WhatsApp">💬</a>
+</div>
+
+<script>
+var NUM="919595630507";
+function wa(t){return "https://wa.me/"+NUM+"?text="+encodeURIComponent(t)}
+var P=[
+ {n:"California Route 66 T-Shirt",c:"tee",p:"₹450",i:"images/tee-cali.jpg"},
+ {n:"Nextron 33 Oversized T-Shirt",c:"tee",p:"₹450",i:"images/tee-nextron.jpg"},
+ {n:"Cream Oversized T-Shirt",c:"tee",p:"₹450",i:"images/tee-clarity.jpg"},
+ {n:"Ben 10 Colour-Block T-Shirt",c:"tee",p:"₹450",i:"images/tee-ben10.jpg"},
+ {n:"Polo T-Shirt (Red)",c:"polo",i:"images/polo-red.jpg"},
+ {n:"Polo T-Shirt (Black)",c:"polo",i:"images/polo-black.jpg"},
+ {n:"Polo T-Shirt (Maroon)",c:"polo",i:"images/polo-maroon.jpg"},
+ {n:"Premium Box Shirts",c:"shirt",i:"images/shirts.jpg"},
+ {n:"Full Sleeve Henley (White)",c:"shirt",i:"images/henley-white.jpg"},
+ {n:"Full Sleeve Henley (Black)",c:"shirt",i:"images/henley-black.jpg"},
+ {n:"Sports Lower (Blue)",c:"lower",i:"images/lower-blue.jpg"},
+ {n:"Sports Lower (Grey)",c:"lower",i:"images/lower-grey.jpg"},
+ {n:"Sports Lower (White)",c:"lower",i:"images/lower-white.jpg"},
+ {n:"Sports Lower (Black-Red)",c:"lower",i:"images/lower-black.jpg"},
+ {n:"Winter Jacket (Blue Mountain)",c:"jacket",i:"images/jacket-blue.jpg"},
+ {n:"Winter Jacket (Grey Forest)",c:"jacket",i:"images/jacket-grey.jpg"}
+];
+var g=document.getElementById("grid");
+P.forEach(function(x){
+  var a=document.createElement("a");
+  a.className="card";a.dataset.c=x.c;a.target="_blank";a.rel="noopener";
+  a.href=wa("Hi, mujhe Life of Man Fashion ka "+x.n+" chahiye. Price aur availability bataiye.");
+  a.innerHTML='<img src="'+x.i+'" alt="'+x.n+'" loading="lazy"><div class="info"><div class="name">'+x.n+'</div>'+
+   (x.p?'<div class="price">'+x.p+'</div>':'<div class="price" style="color:#a9a59b">Price ke liye pucho</div>')+
+   '<div class="ask">WhatsApp pe pucho →</div></div>';
+  g.appendChild(a);
+});
+document.getElementById("chips").addEventListener("click",function(e){
+  var b=e.target.closest(".chip");if(!b)return;
+  document.querySelectorAll(".chip").forEach(function(c){c.classList.remove("on")});
+  b.classList.add("on");
+  document.querySelectorAll(".card").forEach(function(c){
+    c.classList.toggle("hide",b.dataset.f!=="all"&&c.dataset.c!==b.dataset.f)});
+});
+var hi=wa("Hi, mujhe Life of Man Fashion ke baare mein jaankari chahiye.");
+document.getElementById("heroWa").href=hi;document.getElementById("fabWa").href=hi;
+</script>
+</body>
+</html>
